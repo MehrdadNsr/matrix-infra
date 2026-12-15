@@ -13,7 +13,6 @@ Claude Security
 Claude Science
 Capabilities
 Artifacts
-Design
 Connectors
 Plugins
 Skills
@@ -231,7 +230,6 @@ Pricing
 Log in
 Capabilities
 Artifacts
-Design
 Connectors
 Plugins
 Skills
@@ -333,7 +331,6 @@ Pricing
 Log in
 Capabilities
 Artifacts
-Design
 Connectors
 Plugins
 Skills
