@@ -13,7 +13,6 @@ Claude Security
 Claude Science
 Capabilities
 Artifacts
-Connectors
 Plugins
 Skills
 Extensions
@@ -70,9 +69,6 @@ K-12 teachers
 Life sciences
 Manufacturing
 Nonprofits
-More for enterprises
-Claude Partner Network
-Startup program
 Browse marketplace
 Customers
 Contact sales
@@ -233,7 +229,6 @@ Pricing
 Log in
 Capabilities
 Artifacts
-Connectors
 Plugins
 Skills
 Extensions
@@ -334,7 +329,6 @@ Pricing
 Log in
 Capabilities
 Artifacts
-Connectors
 Plugins
 Skills
 Extensions
